@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الحرف | CraftsBorG</title>
+  <meta name="description" content="كل حرف CraftsBorG في برج العرب الجديدة: سباكة، كهرباء، نجارة، تكييف، ألوميتال ودهانات، مع بحث سريع وفلتر بين حرف الصيانة وحرف التشطيب.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="top-bar">
+        <a class="logo" href="index.html">
+          <img src="images/logo.svg" alt="شعار CraftsBorG">
+          <span>CraftsBorG</span>
+        </a>
+        <div class="header-tools">
+          <button class="theme-btn" id="themeBtn" type="button">الوضع الليلي</button>
+          <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">القائمة</button>
+        </div>
+      </div>
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="trades.html" class="active">الحرف</a></li>
+          <li><a href="order.html">اطلب حرفة</a></li>
+          <li><a href="how.html">إزاي بنشتغل</a></li>
+          <li><a href="about.html">عننا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">الحرف</h1>
+        <p class="section-sub">6 حرف. اكتب اسم الحرفة في البحث أو اختار النوع.</p>
+
+        <div class="tools-bar">
+          <label for="searchInput">ابحث عن حرفة</label>
+          <input class="search-input" id="searchInput" type="text" placeholder="مثال: سباكة أو تكييف">
+          <div class="filters">
+            <button class="filter-btn on" type="button" data-cat="all">كل الحرف</button>
+            <button class="filter-btn" type="button" data-cat="repair">صيانة وإصلاح</button>
+            <button class="filter-btn" type="button" data-cat="finish">تشطيب وتركيب</button>
+          </div>
+        </div>
+
+        <div class="grid" id="tradesGrid">
+
+          <div class="card trade-card" id="plumbing" data-cat="repair" data-name="سباكة تسليك تسريبات أدوات صحية مواسير حمام مطبخ">
+            <img src="images/icon-plumbing.svg" alt="أيقونة حنفية ومفتاح سباكة">
+            <h3>سباكة</h3>
+            <p>تسليك المواسير، إصلاح التسريبات، وتركيب الأدوات الصحية.</p>
+            <a class="card-link" href="order.html?trade=plumbing">اطلب الحرفة</a>
+          </div>
+
+          <div class="card trade-card" id="electric" data-cat="repair" data-name="كهرباء أعطال لوحات إنارة تركيبات لمبات مفاتيح">
+            <img src="images/icon-electric.svg" alt="أيقونة برق كهرباء">
+            <h3>كهرباء</h3>
+            <p>أعطال الكهرباء، تركيب اللوحات، والإنارة والتركيبات.</p>
+            <a class="card-link" href="order.html?trade=electric">اطلب الحرفة</a>
+          </div>
+
+          <div class="card trade-card" id="ac" data-cat="repair" data-name="تكييف تركيب صيانة شحن فريون مكيفات تكييفات">
+            <img src="images/icon-ac.svg" alt="أيقونة وحدة تكييف">
+            <h3>تكييف</h3>
+            <p>تركيب التكييفات، الصيانة الدورية، وشحن الفريون.</p>
+            <a class="card-link" href="order.html?trade=ac">اطلب الحرفة</a>
+          </div>
+
+          <div class="card trade-card" id="carpentry" data-cat="finish" data-name="نجارة أبواب مطابخ دواليب تصليحات خشب">
+            <img src="images/icon-carpentry.svg" alt="أيقونة منشار نجارة">
+            <h3>نجارة</h3>
+            <p>الأبواب، المطابخ، الدواليب، وتصليحات الخشب.</p>
+            <a class="card-link" href="order.html?trade=carpentry">اطلب الحرفة</a>
+          </div>
+
+          <div class="card trade-card" id="aluminium" data-cat="finish" data-name="ألوميتال ألومنيوم شبابيك أبواب مطابخ">
+            <img src="images/icon-aluminium.svg" alt="أيقونة شباك ألومنيوم">
+            <h3>ألوميتال</h3>
+            <p>شبابيك وأبواب الألومنيوم، ومطابخ الألوميتال.</p>
+            <a class="card-link" href="order.html?trade=aluminium">اطلب الحرفة</a>
+          </div>
+
+          <div class="card trade-card" id="paint" data-cat="finish" data-name="دهانات معجون دهان حوائط ديكورات بوية">
+            <img src="images/icon-paint.svg" alt="أيقونة رولة دهانات">
+            <h3>دهانات</h3>
+            <p>المعجون، دهان الحوائط، والديكورات.</p>
+            <a class="card-link" href="order.html?trade=paint">اطلب الحرفة</a>
+          </div>
+
+        </div>
+
+        <div class="no-results" id="noResults">
+          <p>مفيش حرفة بالاسم ده. جرّب كلمة تانية زي «سباكة» أو «دهانات».</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <h4>CraftsBorG</h4>
+          <p>دليل حرف وصنايعية في برج العرب الجديدة. كل الحرف في مكان واحد.</p>
+        </div>
+        <div>
+          <h4>الصفحات</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="trades.html">الحرف</a></li>
+            <li><a href="order.html">اطلب حرفة</a></li>
+            <li><a href="how.html">إزاي بنشتغل</a></li>
+            <li><a href="about.html">عننا</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>تواصل</h4>
+          <ul>
+            <li><a href="tel:+201224652817" dir="ltr">0122 465 2817</a></li>
+            <li><a href="https://wa.me/201224652817">واتساب</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy">© 2026 CraftsBorG - برج العرب الجديدة</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اطلب حرفة | CraftsBorG</title>
+  <meta name="description" content="اكتب طلبك في CraftsBorG: الاسم، رقم الموبايل، المنطقة، والحرفة. الفورم بتراجع البيانات بنفسها قبل ما تبعت الطلب على واتساب.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="top-bar">
+        <a class="logo" href="index.html">
+          <img src="images/logo.svg" alt="شعار CraftsBorG">
+          <span>CraftsBorG</span>
+        </a>
+        <div class="header-tools">
+          <button class="theme-btn" id="themeBtn" type="button">الوضع الليلي</button>
+          <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">القائمة</button>
+        </div>
+      </div>
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="trades.html">الحرف</a></li>
+          <li><a href="order.html" class="active">اطلب حرفة</a></li>
+          <li><a href="how.html">إزاي بنشتغل</a></li>
+          <li><a href="about.html">عننا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">اطلب حرفة</h1>
+        <p class="section-sub">اكتب بياناتك واللي محتاجه، وإحنا نراجع الطلب ونكلمك.</p>
+
+        <div class="form-box">
+          <form id="orderForm" novalidate>
+
+            <div class="field" id="field-name">
+              <label for="name">الاسم</label>
+              <input id="name" name="name" type="text" placeholder="اسمك بالكامل">
+              <p class="error" id="error-name"></p>
+            </div>
+
+            <div class="field" id="field-phone">
+              <label for="phone">رقم الموبايل</label>
+              <input id="phone" name="phone" type="tel" placeholder="01xxxxxxxxx" inputmode="numeric">
+              <p class="error" id="error-phone"></p>
+            </div>
+
+            <div class="field" id="field-email">
+              <label for="email">الإيميل (اختياري)</label>
+              <input id="email" name="email" type="email" placeholder="name@example.com">
+              <p class="error" id="error-email"></p>
+            </div>
+
+            <div class="field" id="field-area">
+              <label for="area">المنطقة في برج العرب الجديدة</label>
+              <input id="area" name="area" type="text" placeholder="مثال: الحي الأول - شارع 12">
+              <p class="error" id="error-area"></p>
+            </div>
+
+            <div class="field" id="field-trade">
+              <label for="trade">الحرفة</label>
+              <select id="trade" name="trade">
+                <option value="">اختار الحرفة</option>
+                <option value="سباكة">سباكة</option>
+                <option value="كهرباء">كهرباء</option>
+                <option value="نجارة">نجارة</option>
+                <option value="تكييف">تكييف</option>
+                <option value="ألوميتال">ألوميتال</option>
+                <option value="دهانات">دهانات</option>
+              </select>
+              <p class="error" id="error-trade"></p>
+            </div>
+
+            <div class="field" id="field-details">
+              <label for="details">تفاصيل الطلب</label>
+              <textarea id="details" name="details" placeholder="اكتب العطل أو الشغل المطلوب بالتفصيل"></textarea>
+              <p class="error" id="error-details"></p>
+            </div>
+
+            <button class="submit-btn" type="submit">ابعت الطلب</button>
+          </form>
+
+          <div class="success" id="successBox">
+            <h3>وصلنا طلبك</h3>
+            <p id="successText">شكرًا! راجعنا البيانات وهيتم الرد عليك على الرقم اللي كتبته.</p>
+            <p><a class="btn" id="whatsappLink" href="https://wa.me/201224652817">ابعت الطلب على واتساب</a></p>
+          </div>
+
+          <p class="form-note">مفيش تسجيل ولا حساب. بياناتك بتستخدم بس للتواصل في الطلب.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <h4>CraftsBorG</h4>
+          <p>دليل حرف وصنايعية في برج العرب الجديدة. كل الحرف في مكان واحد.</p>
+        </div>
+        <div>
+          <h4>الصفحات</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="trades.html">الحرف</a></li>
+            <li><a href="order.html">اطلب حرفة</a></li>
+            <li><a href="how.html">إزاي بنشتغل</a></li>
+            <li><a href="about.html">عننا</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>تواصل</h4>
+          <ul>
+            <li><a href="tel:+201224652817" dir="ltr">0122 465 2817</a></li>
+            <li><a href="https://wa.me/201224652817">واتساب</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copy">© 2026 CraftsBorG - برج العرب الجديدة</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/order.js"></script>
+</body>
+</html>
