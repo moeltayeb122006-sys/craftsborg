@@ -1,0 +1,746 @@
+/* CraftsBorG - style.css
+   ألوان البراند: أخضر غامق #0E3B2E / أخضر ورقي #7CB342 / أخضر فاتح #A6D96A */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Tajawal', Tahoma, Arial, sans-serif;
+  background-color: #f7f9f5;
+  color: #1d2b24;
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Cairo', Tahoma, Arial, sans-serif;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+h1 {
+  font-size: 34px;
+}
+
+h2 {
+  font-size: 26px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+a {
+  color: #2f6b3f;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ------- الهيدر ------- */
+.site-header {
+  background-color: #0e3b2e;
+  border-bottom: 4px solid #7cb342;
+}
+
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 0;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: 'Cairo', Tahoma, Arial, sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.logo img {
+  width: 38px;
+  height: 38px;
+}
+
+.main-nav {
+  padding-bottom: 10px;
+}
+
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.main-nav a {
+  display: block;
+  color: #dff0d0;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.main-nav a:hover {
+  background-color: #15503d;
+  color: #ffffff;
+}
+
+.main-nav a.active {
+  background-color: #7cb342;
+  color: #0e3b2e;
+  font-weight: 700;
+}
+
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.menu-btn,
+.theme-btn {
+  background-color: #15503d;
+  color: #ffffff;
+  border: 1px solid #7cb342;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.menu-btn {
+  display: none;
+}
+
+.menu-btn:hover,
+.theme-btn:hover {
+  background-color: #7cb342;
+  color: #0e3b2e;
+}
+
+/* ------- الهيرو ------- */
+.hero {
+  padding: 34px 0;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.hero-text {
+  flex: 1 1 320px;
+}
+
+.hero-text .eyebrow {
+  color: #2f6b3f;
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.hero-text h1 span {
+  color: #2f6b3f;
+}
+
+.hero-text p {
+  color: #44554b;
+  font-size: 18px;
+}
+
+.hero-image {
+  flex: 1 1 300px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #0e3b2e;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 11px 22px;
+  border-radius: 10px;
+  font-family: 'Cairo', Tahoma, Arial, sans-serif;
+  font-weight: 600;
+  border: 2px solid #0e3b2e;
+}
+
+.btn:hover {
+  background-color: #15503d;
+}
+
+.btn-light {
+  background-color: #ffffff;
+  color: #0e3b2e;
+}
+
+.btn-light:hover {
+  background-color: #a6d96a;
+}
+
+/* ------- الأرقام ------- */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 10px 0 30px;
+}
+
+.stat {
+  background-color: #ffffff;
+  border: 1px solid #d8e5cc;
+  border-radius: 12px;
+  padding: 14px;
+  text-align: center;
+}
+
+.stat b {
+  display: block;
+  font-family: 'Cairo', Tahoma, Arial, sans-serif;
+  font-size: 24px;
+  color: #0e3b2e;
+}
+
+.stat span {
+  color: #5b6b62;
+  font-size: 15px;
+}
+
+/* ------- الأقسام ------- */
+.section {
+  padding: 26px 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.section-sub {
+  text-align: center;
+  color: #5b6b62;
+  margin-bottom: 22px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #d8e5cc;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.card img {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  margin-bottom: 4px;
+}
+
+.card p {
+  color: #5b6b62;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.card .card-link {
+  font-weight: 700;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+/* ------- الخطوات ------- */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.step {
+  background-color: #eaf4df;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.step .num {
+  display: inline-block;
+  width: 34px;
+  height: 34px;
+  line-height: 34px;
+  text-align: center;
+  border-radius: 50%;
+  background-color: #0e3b2e;
+  color: #ffffff;
+  font-family: 'Cairo', Tahoma, Arial, sans-serif;
+  margin-bottom: 8px;
+}
+
+/* ------- شريط الطلب ------- */
+.cta {
+  background-color: #0e3b2e;
+  color: #ffffff;
+  border-radius: 16px;
+  padding: 26px;
+  margin: 26px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cta h2 {
+  margin-bottom: 4px;
+}
+
+.cta p {
+  color: #cfe3bd;
+  margin: 0;
+}
+
+.cta a.phone {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 20px;
+  direction: ltr;
+  display: inline-block;
+}
+
+/* ------- صفحة الحرف ------- */
+.tools-bar {
+  background-color: #ffffff;
+  border: 1px solid #d8e5cc;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 20px;
+}
+
+.tools-bar label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #c3d4b5;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 16px;
+  background-color: #f7f9f5;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.filter-btn {
+  background-color: #eaf4df;
+  border: 1px solid #c3d4b5;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-family: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  color: #1d2b24;
+}
+
+.filter-btn.on {
+  background-color: #0e3b2e;
+  color: #ffffff;
+  border-color: #0e3b2e;
+}
+
+.no-results {
+  display: none;
+  background-color: #ffffff;
+  border: 1px dashed #c3d4b5;
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+  color: #5b6b62;
+}
+
+.no-results.show {
+  display: block;
+}
+
+/* ------- الفورم ------- */
+.form-box {
+  background-color: #ffffff;
+  border: 1px solid #d8e5cc;
+  border-radius: 14px;
+  padding: 20px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.field {
+  margin-bottom: 12px;
+}
+
+.field label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #c3d4b5;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 16px;
+  background-color: #f7f9f5;
+  color: #1d2b24;
+}
+
+.field textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.field.bad input,
+.field.bad select,
+.field.bad textarea {
+  border-color: #c62828;
+  background-color: #fdf1f1;
+}
+
+.error {
+  color: #c62828;
+  font-size: 14px;
+  margin: 4px 0 0;
+  min-height: 18px;
+}
+
+.submit-btn {
+  background-color: #0e3b2e;
+  color: #ffffff;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 26px;
+  font-family: 'Cairo', Tahoma, Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+}
+
+.submit-btn:hover {
+  background-color: #15503d;
+}
+
+.success {
+  display: none;
+  background-color: #eaf4df;
+  border: 1px solid #7cb342;
+  border-radius: 12px;
+  padding: 16px;
+  margin-top: 16px;
+}
+
+.success.show {
+  display: block;
+}
+
+.success h3 {
+  color: #0e3b2e;
+  margin-bottom: 6px;
+}
+
+.form-note {
+  color: #5b6b62;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* ------- الأسئلة ------- */
+.faq {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background-color: #ffffff;
+  border: 1px solid #d8e5cc;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.faq-q {
+  width: 100%;
+  text-align: right;
+  background-color: #ffffff;
+  border: 0;
+  padding: 14px 16px;
+  font-family: 'Cairo', Tahoma, Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: #0e3b2e;
+  cursor: pointer;
+}
+
+.faq-q:hover {
+  background-color: #f2f8ea;
+}
+
+.faq-a {
+  display: none;
+  padding: 0 16px 14px;
+  color: #44554b;
+}
+
+.faq-item.open .faq-a {
+  display: block;
+}
+
+/* ------- صفحة عننا ------- */
+.about-box {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.about-box .about-text {
+  flex: 1 1 320px;
+}
+
+.about-list {
+  padding-right: 18px;
+  color: #44554b;
+}
+
+.about-list li {
+  margin-bottom: 6px;
+}
+
+/* ------- الفوتر ------- */
+.site-footer {
+  background-color: #0e3b2e;
+  color: #cfe3bd;
+  margin-top: 34px;
+  padding: 24px 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.site-footer h4 {
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.site-footer a {
+  color: #a6d96a;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+.site-footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.copy {
+  border-top: 1px solid #1d5a45;
+  margin-top: 18px;
+  padding-top: 12px;
+  font-size: 14px;
+  color: #a9c49b;
+  text-align: center;
+}
+
+/* ------- الوضع الليلي ------- */
+body.dark {
+  background-color: #0b1a14;
+  color: #e6f0e9;
+}
+
+body.dark .card,
+body.dark .stat,
+body.dark .form-box,
+body.dark .tools-bar,
+body.dark .faq-item,
+body.dark .faq-q,
+body.dark .no-results {
+  background-color: #12291f;
+  border-color: #1f4a38;
+  color: #e6f0e9;
+}
+
+body.dark .faq-q {
+  color: #a6d96a;
+}
+
+body.dark .faq-q:hover {
+  background-color: #17392b;
+}
+
+body.dark .card p,
+body.dark .stat span,
+body.dark .section-sub,
+body.dark .hero-text p,
+body.dark .about-list,
+body.dark .faq-a,
+body.dark .form-note {
+  color: #b6c9bb;
+}
+
+body.dark .field input,
+body.dark .field select,
+body.dark .field textarea,
+body.dark .search-input {
+  background-color: #0e2119;
+  border-color: #1f4a38;
+  color: #e6f0e9;
+}
+
+body.dark .step {
+  background-color: #12291f;
+}
+
+body.dark .filter-btn {
+  background-color: #12291f;
+  border-color: #1f4a38;
+  color: #e6f0e9;
+}
+
+body.dark .filter-btn.on {
+  background-color: #7cb342;
+  color: #0e3b2e;
+}
+
+body.dark .btn-light {
+  background-color: #a6d96a;
+  color: #0e3b2e;
+}
+
+/* ------- الموبايل والتابلت ------- */
+@media (max-width: 900px) {
+  .grid,
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-inner {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .hero-text .buttons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 767px) {
+  h1 {
+    font-size: 27px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .menu-btn {
+    display: inline-block;
+  }
+
+  .top-bar {
+    justify-content: space-between;
+  }
+
+  .main-nav {
+    width: 100%;
+    display: none;
+  }
+
+  .main-nav.open {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+  }
+
+  .main-nav a {
+    padding: 11px 12px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .grid,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .cta {
+    text-align: center;
+    justify-content: center;
+  }
+}
